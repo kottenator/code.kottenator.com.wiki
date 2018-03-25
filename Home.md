@@ -1,5 +1,5 @@
-Welcome to the code.kottenator.com wiki!
+Welcome to the `code.kottenator.com` wiki!
 
 Table of contents:
 
-TODO
+* [[Installation instructions|Installation]]
